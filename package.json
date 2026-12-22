@@ -10,12 +10,12 @@
     "preview": "node src/makeToolbox.js; vite preview"
   },
   "dependencies": {
-    "@blockly/field-colour": "^6.0.11",
-    "@blockly/field-colour-hsv-sliders": "^6.0.11",
-    "@blockly/field-dependent-dropdown": "^5.0.9",
-    "@blockly/field-multilineinput": "^6.0.8",
-    "@blockly/field-slider": "^8.0.8",
-    "blockly": "^12.4.1",
+    "@blockly/field-colour": "^13.5.1",
+    "@blockly/field-colour-hsv-sliders": "^13.5.1",
+    "@blockly/field-dependent-dropdown": "^13.5.1",
+    "@blockly/field-multilineinput": "^13.5.1",
+    "@blockly/field-slider": "^13.5.1",
+    "blockly": "^13.5.1",
     "typescript": "^5.3.3",
     "vue": "^3.5.43"
   },
